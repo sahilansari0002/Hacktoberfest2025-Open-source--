@@ -1,3 +1,18 @@
+<a name="overview"></a>
+<img src=".github/project-guide.svg" width="100%" alt="Code Gallery · Community projects · Java · HTML · JavaScript">
+
+<p align="center"><a href="https://github.com/DhanushNehru/Hacktoberfest2025"><strong>Upstream ↗</strong></a></p>
+
+**Code Gallery** · A mixed-language collection with small algorithm exercises and browser projects.
+
+| Explore | What to look for |
+| :--- | :--- |
+| [`Kadane'sAlgo.java`](Kadane'sAlgo.java) | Read the maximum subarray solution. |
+| [`index.html`](Add%20Code%20Here/JAVASCRIPT/Quiz-App/index.html) | Open the quiz entry page. |
+| [`Index.html`](Index.html) | Explore the TypeGuard AI page. |
+
+---
+
 # Hacktoberfest 
 ## Open Source Programs
 
